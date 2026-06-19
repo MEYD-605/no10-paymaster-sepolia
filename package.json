@@ -1,0 +1,17 @@
+{
+  "name": "no10-paymaster-sepolia",
+  "version": "1.0.0",
+  "description": "No.10 X Sepolia Paymaster Lab",
+  "main": "src/index.ts",
+  "type": "module",
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "info": "bun run src/index.ts"
+  },
+  "dependencies": {
+    "viem": "^2.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0"
+  }
+}
